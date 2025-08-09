@@ -1,0 +1,238 @@
+    *{
+        box-sizing: border-box;
+    }
+    html,body{
+        padding: 0px;
+        margin: 0px;
+    }
+    body{
+        width: 100%;
+        height: 100%;
+        position: fixed;
+        top: 0px;
+        left: 0px;
+        background: rgb(94, 94, 114);
+        display: flex;
+    }
+    .wrap{
+        width: 60%;
+        height: 98%;
+        margin: 0 auto;
+        align-self: center;
+        background-color: rgb(7, 47, 48);
+        display: flex;
+
+    }
+    .card{
+        width: 45%;
+        height: 95%;
+        align-self: center;
+        align-content: center;
+        background-color: rgb(15, 78, 99);
+        box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+        border-radius: 1em;
+        margin: 0 auto;
+    }
+    .calc{
+        width: 80%;
+        height: auto;
+        margin: 0 auto;
+        text-align: center;
+    }
+    #delete{
+        width: 40px;
+        padding: 10px;
+        position: relative;
+        left: 125px;
+        top: 10px;
+        height: 35px;
+        cursor: pointer;
+        border-radius: 50%;
+        
+    }
+    #delete:hover{
+        background-color: grey;
+        border-radius: 50%;
+        
+    }
+    button{
+        padding: 15px;
+        width: 70px;
+        height: 70px;
+        border-radius: 50%;
+        margin-top: 5px;
+        font-size: 25px;
+        border: none;
+        cursor: pointer;
+        font-weight: bolder;
+        box-shadow: 0 5px 10px 0 #0000004d, 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    }
+    button:hover{
+        cursor: pointer;
+        transition: all .5s;
+    }
+    input{
+        width: 100%;
+        height: auto;
+        padding: 40px;
+        font-size: 200%;
+        font-weight: bolder;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: rgb(118, 211, 240);
+        border-radius: .3em;
+        box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    }
+    #x_operators{
+        background-color: rgb(7, 192, 176);
+    }
+    #x_operators:hover{
+        background: rebeccapurple;
+        cursor: pointer;
+    }
+    #y_operators{
+        background-color: rgb(138, 9, 117);
+    }
+    #y_operators:hover{
+        cursor: pointer;
+        background-color: goldenrod;
+    }
+    #numbers{
+        background-color: rgb(102, 60, 8);
+    }
+    #numbers:hover{
+        cursor: pointer;
+        background-color: goldenrod;
+    }
+    #equal{
+        background-color: rgb(12, 136, 103);
+    }
+    #equal:hover{
+        cursor: pointer;
+        background-color: limegreen;
+    }
+
+    /*.........................Mobile View..........................*/
+
+    @media screen and (max-width: 500px) {
+        body{
+        width: 100%;
+        height: auto;
+        position: initial;
+        top: none;
+        left: none;
+        background: rgb(192, 81, 164);
+        display: block;
+    }   
+    .wrap{
+        width: 100%;
+        height: 100%;
+        margin: 0 auto;
+        align-self: center;
+        background-color: rgb(46, 111, 112);
+        display: block;
+
+    }
+    .card{
+        width: 100%;
+        height: 100%;
+        background-color: rgb(15, 78, 99);
+        box-shadow: 0 5px 10px 0 rgba(0, 0, 0, 0.3), 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+        border-radius: 1em;
+        margin: 0 auto;
+    }
+    .calc{
+        width: 100%;
+        background: transparent;
+        height: auto;
+        padding-bottom: 50px;
+        margin: 0 auto;
+        background-color: rgba(0, 0, 0, 0.493);
+        text-align: center;
+    }
+    #delete{
+        width: 15%;
+        padding: 2%;
+        position: relative;
+        left: 125px;
+        top: 10px;
+        height: 10%;
+        cursor: pointer;
+        outline: none;
+        border-radius: 50%;
+        
+    }
+    #delete:hover{
+        background-color: transparent;
+        border-radius: 50%;
+        
+    }
+    button{
+        width: 17%;
+        height: 1%;
+        padding: 4%;
+        border-radius: .5em;
+        margin: 1%;
+        color: white;
+        margin-top: 3.5%;
+        text-align: center;
+        font-size: 25px;
+        border: 1px solid white;
+        cursor: pointer;
+        font-weight: bolder;
+        transition: all .5s ease-in-out;
+        box-shadow: 0 5px 10px 0 #0000004d, 0 7px 21px 0 rgba(0, 0, 0, 0.20);
+    }
+    button:hover{
+        cursor: pointer;
+        transition: all .5s;
+    }
+    input{
+        width: 100%;
+        height: auto;
+        padding: 40px;
+        font-size: 200%;
+        font-weight: bolder;
+        font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+        color: rgb(118, 211, 240);
+        border-radius: 0em;
+        background-color: rgba(5, 5, 201, 0.048);
+        transition: all .5s;
+        box-shadow: none;
+        border: none;
+    }
+    #x_operators{
+        background-color: transparent;
+        color: rgb(62, 216, 255);
+        font-weight: bolder;
+        background-color: rgba(128, 128, 128, 0.158);
+    }
+    #x_operators:hover{
+        background: rgba(128, 128, 128, 0.158);
+        cursor: pointer;
+    }
+    #y_operators{
+        background-color: transparent;
+        color: rgb(62, 216, 255);
+        font-weight: bolder;
+        background-color: rgba(128, 128, 128, 0.158);
+    }
+    #y_operators:hover{
+        cursor: pointer;
+        background-color: rgba(128, 128, 128, 0.158);
+    }
+    #numbers{
+        background-color: transparent;
+        background-color: rgba(128, 128, 128, 0.158);
+    }
+    #numbers:hover{
+        cursor: pointer;
+        background-color: rgba(128, 128, 128, 0.158);
+    }
+    #equal{
+        background-color: rgba(50, 205, 50, 0.295);
+    }
+    #equal:hover{
+        cursor: pointer;
+        background-color: rgba(0, 255, 0, 0.712);
+    }
+    }

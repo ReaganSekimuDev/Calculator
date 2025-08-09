@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="Pics/calculator.png" type="image/png">
+    <title>Reagan Calculator</title>
+</head>
+<body>
+    <div class="wrap">
+        <div class="card">
+            <div class="calc">
+            <div class="ans">
+                <input type="text" id="ans" disabled >
+                <img src="Pics/delete.png" id="delete" onclick="Del()" alt="Del">
+                <hr>
+            </div>
+            <div class="btns">
+                <button style="color:rgb(241, 3, 114)" id="x_operators" onclick="Clr()">C</button>
+                <button id="x_operators" onclick="Oper('(')">(</button>
+                <button id="x_operators" onclick="Oper(')')">)</button>
+                <button id="x_operators" onclick="Percent()">%</button>
+                <br>
+                <button id="numbers" onclick="Num(7)">7</button>
+                <button id="numbers" onclick="Num(8)">8</button>
+                <button id="numbers" onclick="Num(9)">9</button>
+                <button id="y_operators" onclick="Oper('/')">/</button>
+                <br>
+                <button id="numbers" onclick="Num(6)">6</button>
+                <button id="numbers" onclick="Num(5)">5</button>
+                <button id="numbers" onclick="Num(4)">4</button>
+                <button id="y_operators" onclick="Oper('*')">*</button>
+                <br>
+                <button id="numbers" onclick="Num(3)">3</button>
+                <button id="numbers" onclick="Num(2)">2</button>
+                <button id="numbers" onclick="Num(1)">1</button>
+                <button id="y_operators" onclick="Oper('-')">-</button>
+                <br>
+                <button id="numbers" onclick="Num(0)">0</button>
+                <button id="numbers" onclick="Num('.')">.</button>
+                <button id="equal" onclick="Equal()">=</button>
+                <button id="y_operators" onclick="Oper('+')">+</button>
+            </div>
+        </div>
+    </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
